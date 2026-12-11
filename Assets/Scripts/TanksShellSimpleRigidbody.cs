@@ -19,7 +19,7 @@ public class TanksShellSimpleRigidbody : MonoBehaviour {
         // Se o obxecto colidido ten a tag "tank", considerámolo un impacto válido.
         if (col.gameObject.tag == "tank") {
             // Mensaxe de depuración
-            Debug.Log("Hit tank");
+            //Debug.Log("Hit tank");
 
             // Instanciamos o efecto de explosión na posición actual do proxectil.
             GameObject exp = Instantiate(explosion, this.transform.position, Quaternion.identity);
